@@ -30,7 +30,7 @@ The Power BI dashboard provides a "DNA" deep dive into each country's economy:
 
 ## 👤 Author
 **Mohamed** | Macro-Financial Analyst & Data Scientist
-*   [LinkedIn Profile] *((https://www.linkedin.com/in/mohamed-cherroud-412b582a4)*
+*   [LinkedIn Profile] *(https://www.linkedin.com/in/mohamed-cherroud-412b582a4)*
 *   [GitHub Profile](https://github.com/Mohamed-Eco)
 
 ---
