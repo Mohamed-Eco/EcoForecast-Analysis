@@ -26,7 +26,7 @@ The Power BI dashboard provides a "DNA" deep dive into each country's economy:
 *   📈 **Interactive Econometric Report:** [Click here to view the Python analysis](https://mohamed-eco.github.io/EcoForecast-Analysis/)
 *   📊 **Power BI Dashboard:** *(Insert NovyPro Link Here)*
 *   📝 **Full Article & Methodology (Medium):** *([Read the full article on Medium](https://medium.com/@Mohamed-Eco)*
-*   💻 **Python Source Code (Jupyter Notebook):** [View the backend code and data processing here](.EcoForecast_Econometric_Analysis.ipynb)
+*   💻 **Python Source Code (Jupyter Notebook):** [View the backend code and data processing here](EcoForecast_Econometric_Analysis.ipynb)
 ## 👤 Author
 **Mohamed** | Macro-Financial Analyst & Data Scientist
 *   [LinkedIn Profile] *(https://www.linkedin.com/in/mohamed-cherroud-412b582a4)*
