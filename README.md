@@ -52,11 +52,11 @@ The **US Dollar Index (DXY)**—rather than the Fed Rate directly—acts as the 
 *Egypt: Suez Canal revenue, FDI base effects, CPI inflation, and foreign currency sources.*
 
 ### 7. Regional Analysis — Composite Stress Score & Risk Ranking
-![Regional Analysis](screenshots/07_regional_analysis.png.png)
+![Regional Analysis](screenshots/07_Regional_Analysis.png.png)
 *Regional Analysis: Composite Stress Score (0–100), dynamic narrative, risk ranking, and external debt vs. FX reserves matrix.*
 
 ### 8. Forecast Scenario — Oil Shock Simulation (2026–2030)
-![Forecast Scenario – Morocco Oil Shock -50%](screenshots/08_forecast_scenario.png.png)
+![Forecast Scenario – Morocco Oil Shock -50%](screenshots/08_forecast_Scenario.png.png)
 *Forecast Scenario: Interactive oil-shock slider (±50%), projection bands, and asymmetric transmission for net exporters vs. net importers.*
 
 ---
