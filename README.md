@@ -1,36 +1,91 @@
-# 🌍 EcoForecast: North Africa Macro-Financial Monitor (2015-2025)
+# 🌍 EcoForecast: North Africa Macro-Financial Monitor (2015–2025)
 
-> **"Beyond the Fed Rate: How Does the Strong Dollar Reshape Macro-Financial Resilience in North Africa?"**
+> **“Beyond the Fed Rate: How Does the Strong Dollar Reshape Macro-Financial Resilience in North Africa?”**
 
-## 📌 Executive Summary
-EcoForecast is an end-to-end macroeconomic analytical ecosystem designed to assess the impact of US monetary policy (Fed Rate & USD Index) on the economic growth of five North African countries: Algeria, Egypt, Libya, Morocco, and Tunisia. 
-
-Rather than relying on theoretical assumptions, this project utilizes **Econometric Modeling (PanelOLS)**, **Time-Series Stationarity Tests (ADF)**, and **Interactive Data Visualization** to prove that the **US Dollar Index (DXY)** —not the Fed Rate directly—is the primary transmission channel of global shocks to the region (P-value = 0.0156).
-
-## 🛠️ Tech Stack & Methodology
-This project is a full-stack data pipeline:
-*   **Data Preprocessing & Visualization:** Python (Pandas, Seaborn, Matplotlib, Statsmodels).
-*   **Econometric Analysis:** Stata (PanelOLS with Fixed Effects) & Python (Linearmodels).
-*   **Business Intelligence & Storytelling:** Power BI (DAX, Custom Visuals, AI Decomposition Trees).
-*   **Web Deployment:** GitHub Pages (HTML Export from Jupyter Notebook).
-
-## 📊 The Dashboard
-The Power BI dashboard provides a "DNA" deep dive into each country's economy:
-*   🇩🇿 **Algeria:** Hydrocarbon Resilience & FX Buffers.
-*   🇲🇦 **Morocco:** Trade Openness & FDI Sensitivity.
-*   🇹🇳 **Tunisia:** Tourism & Eurozone Linkage.
-*   🇱🇾 **Libya:** Oil Production Volatility.
-*   🇪🇬 **Egypt:** Suez Canal Revenue & Imported Inflation.
-
-## 🚀 Explore the Live Project
-*   📈 **Interactive Econometric Report:** [Click here to view the Python analysis](https://mohamed-eco.github.io/EcoForecast-Analysis/)
-*   📊 **Power BI Dashboard:** *(Insert NovyPro Link Here)*
-*   📝 **Full Article & Methodology (Medium):** *([Read the full article on Medium](https://medium.com/@Mohamed-Eco)*
-*   💻 **Python Source Code (Jupyter Notebook):** [View the backend code and data processing here](EcoForecast_Econometric_Analysis.ipynb)
-## 👤 Author
-**Mohamed** | Macro-Financial Analyst & Data Scientist
-*   [LinkedIn Profile] *(https://www.linkedin.com/in/mohamed-cherroud-412b582a4)*
-*   [GitHub Profile](https://github.com/Mohamed-Eco)
+[![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)](https://www.python.org/)
+[![Stata](https://img.shields.io/badge/Econometrics-PanelOLS-red)](https://www.stata.com/)
+[![Power BI](https://img.shields.io/badge/BI-Power%20BI-yellow?logo=powerbi)](https://powerbi.microsoft.com/)
 
 ---
-*Disclaimer: This project is for analytical and portfolio purposes. Data sources: IMF, World Bank.*
+
+## 📌 Executive Summary
+
+**EcoForecast** is an end-to-end macroeconomic, econometric, and business-intelligence ecosystem designed to assess how global financial shocks—specifically **US Dollar strength (DXY)** and **monetary policy (Fed Rate)**—transmit to the macro-financial resilience of five North African economies: **Algeria, Egypt, Libya, Morocco, and Tunisia (2015–2025)**.
+
+Unlike purely theoretical frameworks, this project combines:
+1. **Econometric Modeling (PanelOLS with Fixed Effects + ADF Stationarity Tests)**
+2. **Interactive Power BI Stress-Testing Dashboard (26 Risk Lenses, 2015–2025 + 2026–2030 Scenarios)**
+3. **Country-Specific Economic "DNA" Narratives**
+
+**Core Empirical Finding:**  
+The **US Dollar Index (DXY)**—rather than the Fed Rate directly—acts as the primary transmission channel of global shocks to North Africa’s external buffers and debt dynamics (**p-value = 0.0156**). Furthermore, shocks are **asymmetric**: hydrocarbon exporters (Algeria, Libya) face terms-of-trade and fiscal volatility, while trade/services importers (Morocco, Tunisia, Egypt) face external financing, imported inflation, and FX reserve pressures.
+
+---
+
+## 🚀 Explore the Live Project
+
+- **📈 Interactive Econometric Report (Python):**
+  - [Jupyter Notebook](EcoForecast_Econometric_Analysis.ipynb)
+  - [HTML Export (GitHub Pages)](https://mohamed-eco.github.io/EcoForecast-Analysis/)
+- **📊 Power BI Dashboard:**  
+  *Full interactive `.pbix`, PDF report, and 60-second demo video are available upon request (or via the portfolio post).*
+- **💾 Dataset:**  
+  [Master Micro-Final Dataset (Excel)](Master_Micro_DATA_Finale.xlsx)
+
+---
+
+## 🧠 Country-Specific Economic DNA
+
+| Country | Structural Focus | Key Vulnerability / Transmission Channel |
+|---|---|---|
+| 🇩🇿 **Algeria** | Hydrocarbon Resilience & FX Buffers | Oil price volatility, fiscal dependence, import substitution |
+| 🇲🇦 **Morocco** | Trade Openness & FDI Sensitivity | Eurozone demand, energy import bill, manufacturing base (MVA) |
+| 🇹🇳 **Tunisia** | Tourism & Eurozone Linkage | External financing pressure, sovereign debt (>70% GDP), FX reserves |
+| 🇱🇾 **Libya** | Oil Production Volatility | Hydrocarbon concentration, liquidity/security shocks, volatile buffers |
+| 🇪🇬 **Egypt** | Suez Canal Revenue & Imported Inflation | USD debt burden, import costs, inflation pass-through, base-year effects |
+
+---
+
+## ⚙️ Tech Stack & Methodology
+
+- **Data Preprocessing & Visualization:** Python (`Pandas`, `Seaborn`, `Matplotlib`, `Statsmodels`)
+- **Econometric Analysis:** Stata (`PanelOLS` with Fixed Effects) & Python (`statsmodels`)
+- **Business Intelligence & Storytelling:** Power BI (`DAX`, dynamic narratives, custom visuals, sensitivity bands)
+- **Web Deployment:** GitHub Pages (HTML export from Jupyter Notebook)
+
+### 1. Econometric Specification
+- Panel Fixed-Effects regression across 5 economies (2015–2025)
+- Stationarity verified via Augmented Dickey-Fuller (ADF) tests
+- Key test: Transmission of DXY vs. Fed Rate to external resilience indicators (FX reserves, current account, debt ratios)
+- **p-value = 0.0156** supporting DXY as the dominant channel
+
+### 2. Stress-Testing & Risk Scoring Framework (Power BI)
+- **26 Macro-Financial Risk Lenses:** Inflation, Current Account (% GDP and USD), Gross/External Debt, FX Reserves, Exchange Rate, GDP Growth, Unemployment, MVA, Tourism/Remittances Dependency, Trade Openness, Policy Rate, etc.
+- **Composite Stress Score (0–100):** Continuous normalized score across lenses
+- **Risk Tiers:** `Low (<20)` · `Moderate (20–39)` · `Elevated (40–59)` · `High (60–79)` · `Critical (≥80)`
+- **Scenario Simulation (2026–2030):** Interactive Oil Shock slider (`-50%` to `+50%`) with asymmetric transmission for Net Exporters vs. Net Importers
+
+---
+
+## ⚠️ Limitations & Governance Disclaimer
+
+- **Composite Stress Score (0–100)** is an **internal illustrative proxy** inspired by IMF/World Bank surveillance tiers. It is **not** an official sovereign credit rating (S&P/Moody’s/Fitch).
+- **Scenario multipliers** are illustrative linear/elasticity-based sensitivities designed for interactive stress-testing, not a full DSGE/VAR forecast.
+- **Data Sources:** IMF World Economic Outlook (WEO), World Bank WDI, national official statistics.
+- Some ratios (e.g., base-year exchange-rate depreciation in 2015) return `N/A` where prior-year data is unavailable.
+
+---
+
+## 👤 Author
+
+**Mohamed Cherroud**  
+*Macro-Financial Analyst & Data Scientist*
+
+- 💼 [LinkedIn Profile](https://www.linkedin.com/in/mohamed-cherroud-412b582a4)
+- 🐙 [GitHub Profile](https://github.com/Mohamed-Eco)
+- 📍 North Africa / Global
+
+---
+
+> *Disclaimer: This project is developed for analytical, research, and portfolio purposes. Data sources: IMF & World Bank.*
+
