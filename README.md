@@ -24,39 +24,39 @@ The **US Dollar Index (DXY)**—rather than the Fed Rate directly—acts as the 
 ## 📊 Dashboard Snapshots (Power BI — 8 Pages in Sequential Order)
 
 ### 1. Home — Regional Overview (All Economies)
-![Home – Regional Macro-Financial Overview](screenshots/01_home.png)
+![Home – Regional Macro-Financial Overview](screenshots/01_home.png.png)
 *Home (All): Regional aggregates, global drivers (Brent, Fed Rate, USD Index), and econometric validity table.*
 
 ### 1b. Home — Dynamic Country Drill-Down (Algeria)
-![Home – Algeria Dynamic View](screenshots/01b_home_algeria.png)
+![Home – Algeria Dynamic View](screenshots/01b_home_algeria.png.png)
 *Home (Algeria selected): Cards, narrative, and charts update dynamically by country.*
 
 ### 2. Algeria — Economic DNA
-![Algeria DNA](screenshots/02_algeria_dna.png)
+![Algeria DNA](screenshots/02_algeria_dna.png.png)
 *Algeria: Hydrocarbon resilience, current account deficit, energy dependency, and FX buffers.*
 
 ### 3. Morocco — Economic DNA
-![Morocco DNA](screenshots/03_morocco_dna.png)
+![Morocco DNA](screenshots/03_morocco_dna.png.png)
 *Morocco: Trade openness, FDI inflows, manufacturing value added (MVA), and exchange-rate sensitivity.*
 
 ### 4. Tunisia — Economic DNA
-![Tunisia DNA](screenshots/04_tunisia_dna.png)
+![Tunisia DNA](screenshots/04_tunisia_dna.png.png)
 *Tunisia: Gross debt (>70% GDP), services & tourism receipts, and external liquidity buffers.*
 
 ### 5. Libya — Economic DNA
-![Libya DNA](screenshots/05_libya_dna.png)
+![Libya DNA](screenshots/05_libya_dna.png.png)
 *Libya: Oil revenue volatility, hydrocarbon dependence, and liquidity/debt dynamics.*
 
 ### 6. Egypt — Economic DNA
-![Egypt DNA](screenshots/06_egypt_dna.png)
+![Egypt DNA](screenshots/06_egypt_dna.png.png)
 *Egypt: Suez Canal revenue, FDI base effects, CPI inflation, and foreign currency sources.*
 
 ### 7. Regional Analysis — Composite Stress Score & Risk Ranking
-![Regional Analysis](screenshots/07_regional_analysis.png)
+![Regional Analysis](screenshots/07_regional_analysis.png.png)
 *Regional Analysis: Composite Stress Score (0–100), dynamic narrative, risk ranking, and external debt vs. FX reserves matrix.*
 
 ### 8. Forecast Scenario — Oil Shock Simulation (2026–2030)
-![Forecast Scenario – Morocco Oil Shock -50%](screenshots/08_forecast_scenario.png)
+![Forecast Scenario – Morocco Oil Shock -50%](screenshots/08_forecast_scenario.png.png)
 *Forecast Scenario: Interactive oil-shock slider (±50%), projection bands, and asymmetric transmission for net exporters vs. net importers.*
 
 ---
