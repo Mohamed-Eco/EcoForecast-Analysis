@@ -63,6 +63,7 @@ The **US Dollar Index (DXY)**—rather than the Fed Rate directly—acts as the 
 
 ## 🚀 Explore the Live Project
 
+- **📝 Full Article & Policy Note (Medium):** [Beyond the Fed Rate: How Does the Strong Dollar Reshape Macro-Financial Resilience in North Africa?](https://medium.com/@mcherroud12/beyond-the-fed-rate-how-does-the-strong-dollar-reshape-macro-financial-resilience-in-north-africa-598ac25c2810)
 - **📈 Interactive Econometric Report (Python):**
   - [Jupyter Notebook](EcoForecast_Econometric_Analysis.ipynb)
   - [HTML Export (GitHub Pages)](https://mohamed-eco.github.io/EcoForecast-Analysis/)
